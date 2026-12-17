@@ -19,6 +19,8 @@ This is our official implementation of the paper **"Generation-Aware Latent Comp
 
 <sup>1</sup> KAIST AI &nbsp;&nbsp;&nbsp; <sup>2</sup> Kakao Corp.
 
+<img src="assets/iclr2027_badge.svg" alt="ICLR 2027" height="40">
+
 <sub>This work was done while the first three authors were interns at Kakao Corp.</sub>
 
 </div>
